@@ -20,7 +20,7 @@
 ## Project Structure
 
 ```
-hb_fixed/
+healthcare/
 ├── manage.py
 ├── requirements.txt
 ├── .env                          ← your credentials go here
@@ -74,7 +74,7 @@ hb_fixed/
 ### Step 1 — Open the project in VS Code
 
 Extract the zip and open the folder in VS Code:
-**File → Open Folder → select `hb_fixed`**
+**File → Open Folder → select `healthcare`**
 
 Open the terminal with **Ctrl + `**
 
